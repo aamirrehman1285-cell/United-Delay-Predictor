@@ -1,0 +1,3 @@
+database/flights.db
+*.db
+data/*.zip
